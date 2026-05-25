@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KSK Travel - Agence de voyage au Bénin. Billetterie aérienne, assistance visa, circuits touristiques, réservation d'hôtels.">
+    <title>KSK Travel - Agence de Voyage au Bénin</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-globe"></i> KSK Travel
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#apropos">À Propos</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="hero-content">
+            <h1>Explorez le Monde avec KSK Travel</h1>
+            <p>Votre partenaire de confiance pour tous vos projets de voyage</p>
+            <button class="cta-btn" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                Planifiez Votre Voyage
+            </button>
+        </div>
+    </section>
+
+    <!-- À Propos Section -->
+    <section class="apropos" id="apropos">
+        <div class="container">
+            <h2>À Propos de KSK Travel</h2>
+            <div class="apropos-content">
+                <div class="apropos-text">
+                    <p>Bienvenue chez KSK Travel, votre partenaire de confiance pour tous vos projets de voyage. Nous vous accompagnons dans vos démarches administratives, réservations de billets d'avion, obtention de visas et organisation de circuits touristiques au Bénin et à l'international.</p>
+                    <p>Voyagez en toute sérénité avec une équipe professionnelle à votre écoute. Depuis notre agence basée à Porto-Novo, nous proposons des services complets et personnalisés pour rendre chaque voyage inoubliable.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Destinations</p>
+                        </div>
+                        <div class="stat">
+                            <h3>1000+</h3>
+                            <p>Clients Satisfaits</p>
+                        </div>
+                        <div class="stat">
+                            <h3>10+</h3>
+                            <p>Années d'Expérience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="apropos-image">
+                    <i class="fas fa-suitcase-rolling"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations" id="destinations">
+        <div class="container">
+            <h2>Nos Destinations Principales</h2>
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <div class="destination-icon">🇲🇦</div>
+                    <h3>Maroc</h3>
+                    <p>Découvrez les merveilles de Marrakech, Fès et le Sahara</p>
+                    <a href="#contact" class="learn-more">En savoir plus</a>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-icon">🇹🇷</div>
+                    <h3>Turquie</h3>
+                    <p>Istanbul, Cappadoce et les côtes turquoise</p>
+                    <a href="#contact" class="learn-more">En savoir plus</a>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-icon">🇪🇺</div>
+                    <h3>Europe</h3>
+                    <p>France, Italie, Espagne et bien d'autres pays européens</p>
+                    <a href="#contact" class="learn-more">En savoir plus</a>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-icon">🇦🇪</div>
+                    <h3>Dubaï</h3>
+                    <p>Luxe, modernité et désert aux portes de la ville</p>
+                    <a href="#contact" class="learn-more">En savoir plus</a>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-icon">🇮🇳</div>
+                    <h3>Inde</h3>
+                    <p>Taj Mahal, temples sacrés et spiritualité</p>
+                    <a href="#contact" class="learn-more">En savoir plus</a>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-icon">🇪🇹</div>
+                    <h3>Éthiopie</h3>
+                    <p>Addis-Abéba, Lalibela et les mystères du Nil Bleu</p>
+                    <a href="#contact" class="learn-more">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2>Nos Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Billetterie Aérienne</h3>
+                    <p>Trouvez et réservez les meilleurs tarifs de vols internationaux et domestiques avec les meilleures compagnies aériennes.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <h3>Assistance Visa & E-Visa</h3>
+                    <p>Nous gérons vos demandes de visa et e-visa pour tous les pays offrant ces services aux voyageurs béninois.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3>Démarches Administratives</h3>
+                    <p>Assistance pour l'obtention de passeports, visites médicales et autres documents administratifs au Bénin.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hotel"></i>
+                    </div>
+                    <h3>Réservation d'Hôtels</h3>
+                    <p>Accès à un large réseau d'hôtels partenaires avec des tarifs préférentiels dans le monde entier.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-map"></i>
+                    </div>
+                    <h3>Circuits Touristiques</h3>
+                    <p>Découvrez nos circuits guidés au Bénin et à l'international avec hébergement et visites incluses.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Conseils & Accompagnement</h3>
+                    <p>Notre équipe professionnelle vous conseille et vous accompagne à chaque étape de votre projet de voyage.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog" id="blog">
+        <div class="container">
+            <h2>Conseils de Voyage</h2>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Quand partir au Maroc?</h3>
+                        <p>Découvrez la meilleure saison pour visiter le Maroc, les températures, festivals et événements à ne pas manquer.</p>
+                        <a href="#" class="read-more">Lire l'article</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Guide complet des e-visas</h3>
+                        <p>Tout ce que vous devez savoir sur les e-visas: documents requis, délais, coûts et procédures.</p>
+                        <a href="#" class="read-more">Lire l'article</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <i class="fas fa-suitcase"></i>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Conseils de packing pour vos voyages</h3>
+                        <p>Les essentiels à ne pas oublier pour voyager léger et confortable, selon votre destination.</p>
+                        <a href="#" class="read-more">Lire l'article</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contactez-Nous</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p><a href="tel:+22901970551">+229 01 97 05 51 04</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:kossokofadol602@gmail.com">kossokofadol602@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>Porto-Novo, Bénin</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Horaires</h4>
+                            <p>Lun-Ven: 8h-18h<br>Sam: 9h-16h</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Votre Nom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Votre Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Votre Téléphone" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Sujet de votre demande</option>
+                            <option value="visa">Assistance Visa</option>
+                            <option value="billets">Réservation Billets Aériens</option>
+                            <option value="hotel">Réservation Hôtel</option>
+                            <option value="circuit">Circuit Touristique</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Votre Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>KSK Travel</h4>
+                    <p>Votre agence de voyage de confiance au Bénin pour explorer le monde.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Nous Suivre</h4>
+                    <div class="social-links">
+                        <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 KSK Travel. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
